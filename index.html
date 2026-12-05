@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51 吃瓜网_热门瓜田爆料_娱乐综艺热点合集</title>
+<meta name="description" content="51 吃瓜网梳理当下最热门的娱乐爆料与综艺热点，收录节目名场面、剧集风评、社区讨论与每日瓜田动态，适合追热点、看名场面和比较口碑的观众浏览。">
+<meta name="keywords" content="娱乐爆料,综艺名场面,剧集风评,社区热议,瓜田动态">
+<style>
+:root{
+  --bg:#0f1020;
+  --bg-soft:#16182e;
+  --panel:#1b1e38;
+  --panel-2:#22264a;
+  --line:#2f3460;
+  --text:#eef0ff;
+  --text-dim:#a9aed3;
+  --text-mute:#7f85ae;
+  --brand:#ff5a7a;
+  --brand-2:#ffb03a;
+  --accent:#59e0c0;
+  --accent-2:#7aa2ff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --header-h:60px;
+  --notice-h:38px;
+  --maxw:1320px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(255,90,122,.14), transparent 60%),
+    radial-gradient(900px 500px at 0% 0%, rgba(122,162,255,.13), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:var(--font);
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ============ 吸顶公告条 ============ */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#ff5a7a,#ff8a4a 45%,#ffb03a);
+  color:#1a0d14;
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.2px;
+  overflow:hidden;
+}
+.notice-inner{
+  width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:14px;
+}
+.notice-tag{
+  flex:0 0 auto;background:#1a0d14;color:#ffd9a0;
+  padding:2px 9px;border-radius:999px;font-size:11px;letter-spacing:1px;
+}
+.notice-text{flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-text b{font-weight:900}
+.notice-more{flex:0 0 auto;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+
+/* ============ 页头 ============ */
+.site-header{
+  position:sticky;top:var(--notice-h);z-index:55;
+  background:rgba(15,16,32,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  height:var(--header-h);
+  display:flex;align-items:center;gap:26px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:34px;height:34px;flex:0 0 auto}
+.brand-name{font-size:18px;font-weight:900;letter-spacing:.5px;white-space:nowrap}
+.brand-name span{color:var(--brand)}
+.main-nav{display:flex;align-items:center;gap:4px;flex:1 1 auto;overflow:hidden}
+.main-nav a{
+  padding:6px 11px;border-radius:999px;font-size:13.5px;color:var(--text-dim);
+  white-space:nowrap;transition:.18s;
+}
+.main-nav a:hover{color:#fff;background:var(--panel-2)}
+.header-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:4px 6px 4px 14px;
+}
+.search-box input{
+  background:transparent;border:0;color:var(--text);font-size:13px;width:126px;outline:none;
+}
+.search-box input::placeholder{color:var(--text-mute)}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:4px 12px;font-size:12.5px;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#ff718c}
+.menu-btn{
+  display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);
+  border-radius:9px;padding:7px 10px;font-size:13px;cursor:pointer;
+}
+.search-feedback{
+  display:none;max-width:var(--maxw);margin:0 auto;padding:0 20px 10px;
+  font-size:13px;color:var(--brand-2);
+}
+.search-feedback.on{display:block}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:56px 20px 60px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:2px;color:var(--accent);
+  border:1px solid rgba(89,224,192,.35);border-radius:999px;
+  padding:4px 13px;margin-bottom:20px;font-weight:700;
+}
+.hero h1{
+  font-size:clamp(34px,4.6vw,54px);
+  letter-spacing:1px;
+  background:linear-gradient(100deg,#fff 20%,#ffb9c6 55%,#ffb03a 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:18px;
+}
+.hero-desc{font-size:16px;color:var(--text-dim);max-width:560px;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:999px;font-size:14px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.18s;
+}
+.btn-primary{background:linear-gradient(95deg,var(--brand),#ff8a4a);color:#fff;box-shadow:0 8px 24px rgba(255,90,122,.32)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats div{font-size:12.5px;color:var(--text-mute)}
+.hero-stats b{display:block;font-size:23px;color:#fff;font-weight:900;letter-spacing:.5px}
+.hero-visual{position:relative;aspect-ratio:1/.92}
+.hero-visual svg{width:100%;height:100%}
+.hero-badge{
+  position:absolute;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;padding:9px 14px;font-size:12.5px;box-shadow:var(--shadow);
+  backdrop-filter:blur(6px);
+}
+.hero-badge b{color:var(--brand-2)}
+.hb1{top:6%;left:-4%}
+.hb2{bottom:14%;right:-2%}
+.hb3{bottom:2%;left:12%}
+
+/* ============ 布局：三栏门户 ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:40px 20px 70px;
+  display:grid;grid-template-columns:176px minmax(0,1fr) 268px;gap:32px;
+  align-items:start;
+}
+.side-left{position:sticky;top:calc(var(--notice-h) + var(--header-h) + 18px)}
+.side-right{position:sticky;top:calc(var(--notice-h) + var(--header-h) + 18px)}
+.channel-box{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;
+}
+.channel-box h2{
+  font-size:12px;letter-spacing:2px;color:var(--text-mute);font-weight:700;
+  margin-bottom:12px;padding-left:4px;
+}
+.channel-list li a{
+  display:block;padding:7px 10px;border-radius:8px;font-size:13.5px;color:var(--text-dim);
+  transition:.15s;
+}
+.channel-list li a:hover{background:var(--panel-2);color:#fff}
+.channel-list li a.active{background:rgba(255,90,122,.14);color:var(--brand);font-weight:700}
+
+/* ============ 侧栏模块 ============ */
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;margin-bottom:20px;
+}
+.side-card h2{
+  font-size:13.5px;font-weight:800;margin-bottom:14px;
+  display:flex;align-items:center;gap:7px;
+}
+.side-card h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--brand)}
+.hot-list li{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:13px}
+.hot-list li:last-child{border-bottom:0}
+.hot-num{
+  flex:0 0 18px;height:18px;border-radius:5px;background:var(--panel-2);color:var(--text-mute);
+  font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.hot-list li:nth-child(1) .hot-num{background:var(--brand);color:#fff}
+.hot-list li:nth-child(2) .hot-num{background:var(--brand-2);color:#231a00}
+.hot-list li:nth-child(3) .hot-num{background:var(--accent);color:#04241d}
+.hot-list a:hover{color:var(--brand-2)}
+.hot-meta{color:var(--text-mute);font-size:11.5px}
+.update-stream li{padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:12.8px}
+.update-stream li:last-child{border-bottom:0}
+.update-stream b{display:block;color:var(--text);font-weight:700;margin-bottom:1px}
+.update-stream span{color:var(--text-mute);font-size:11.8px}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:7px}
+.tag-cloud a{
+  font-size:12px;padding:4px 10px;border-radius:999px;
+  background:var(--panel-2);color:var(--text-dim);transition:.15s;
+}
+.tag-cloud a:hover{background:var(--brand);color:#fff}
+
+/* ============ 主内容 ============ */
+.main-col{min-width:0}
+.section{margin-bottom:44px;scroll-margin-top:calc(var(--notice-h) + var(--header-h) + 20px)}
+.section-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--line);
+}
+.section-head h2{
+  font-size:21px;letter-spacing:.5px;display:flex;align-items:center;gap:10px;
+}
+.section-head h2::before{
+  content:"";width:5px;height:20px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.section-head .sub{font-size:12.5px;color:var(--text-mute);white-space:nowrap}
+.lead-text{font-size:14.8px;color:var(--text-dim);line-height:1.9}
+.lead-text p+p{margin-top:12px}
+.lead-text strong{color:#fff}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),#191c36);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 24px 22px;
+}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:rgba(255,90,122,.5);transform:translateY(-3px);box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-cover img{transform:scale(1.05)}
+.card-type{
+  position:absolute;top:10px;left:10px;background:rgba(15,16,32,.82);
+  border:1px solid rgba(255,255,255,.16);color:var(--brand-2);
+  font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.45}
+.card-body h3 a:hover{color:var(--brand)}
+.card-desc{font-size:13px;color:var(--text-dim);line-height:1.7;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px}
+.card-tags span{font-size:11.5px;color:var(--accent);background:rgba(89,224,192,.1);padding:1px 8px;border-radius:5px}
+.card-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.8px;color:var(--text-mute);border-top:1px dashed rgba(255,255,255,.08);padding-top:9px;
+}
+.card-foot b{color:var(--brand-2);font-weight:800}
+
+/* 最新动态 */
+.feed-list{display:flex;flex-direction:column;gap:0}
+.feed-item{
+  display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:13px 4px;border-bottom:1px dashed rgba(255,255,255,.08);
+}
+.feed-item:last-child{border-bottom:0}
+.feed-time{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.feed-main b{font-size:14.5px;font-weight:700}
+.feed-main span{display:block;font-size:12.8px;color:var(--text-mute);margin-top:2px}
+.feed-tag{
+  font-size:11.5px;padding:2px 9px;border-radius:999px;
+  background:var(--panel-2);color:var(--text-dim);white-space:nowrap;
+}
+
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:18px}
+.filter-btn{
+  background:var(--panel);border:1px solid var(--line);color:var(--text-dim);
+  padding:7px 16px;border-radius:999px;font-size:13px;cursor:pointer;transition:.16s;
+}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:linear-gradient(95deg,var(--brand),#ff8a4a);color:#fff;border-color:transparent;font-weight:700}
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 13px;transition:.18s;
+}
+.cat-item:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-item b{display:block;font-size:14px;margin-bottom:4px}
+.cat-item span{font-size:11.8px;color:var(--text-mute);line-height:1.6}
+.no-result{display:none;padding:18px;border:1px dashed var(--line);border-radius:var(--radius-sm);color:var(--text-mute);font-size:13.5px;text-align:center}
+.no-result.on{display:block}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 26px 12px;
+}
+.deep h3{font-size:16.5px;margin:22px 0 10px;color:#fff;display:flex;gap:9px;align-items:center}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{content:"§";color:var(--brand);font-weight:900;font-size:15px}
+.deep p{font-size:14.5px;color:var(--text-dim);margin-bottom:10px;line-height:1.9}
+.deep ul{margin:6px 0 14px;padding-left:0}
+.deep ul li{
+  font-size:14px;color:var(--text-dim);padding-left:18px;position:relative;margin-bottom:7px;line-height:1.8;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;border-radius:2px;background:var(--brand-2);
+}
+.deep ul li b{color:#fff}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:step;display:flex;flex-direction:column;gap:14px}
+.step{
+  display:grid;grid-template-columns:42px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px 18px;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:19px;font-weight:900;color:var(--brand);font-family:ui-monospace,monospace;line-height:1.3;
+}
+.step h3{font-size:14.8px;margin-bottom:5px}
+.step p{font-size:13.5px;color:var(--text-dim)}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare-panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 14px;
+}
+.compare-panel h3{font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.compare-panel h3 em{
+  font-style:normal;font-size:11px;font-weight:700;padding:1px 8px;border-radius:5px;
+  background:rgba(122,162,255,.15);color:var(--accent-2);
+}
+.compare-panel.b h3 em{background:rgba(255,176,58,.15);color:var(--brand-2)}
+.compare-panel dl{margin:0}
+.compare-panel dt{font-size:12.5px;color:var(--text-mute);margin-top:9px}
+.compare-panel dd{margin:1px 0 0;font-size:13.5px;color:var(--text-dim)}
+
+/* FAQ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  margin-bottom:10px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:14px 18px;font-size:14.5px;font-weight:700;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:19px;color:var(--brand);font-weight:400;transition:.2s;flex:0 0 auto;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{color:var(--brand-2)}
+.faq .faq-body{padding:0 18px 15px;font-size:13.8px;color:var(--text-dim);line-height:1.85}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;
+}
+.comment-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;color:#141222;
+}
+.comment-head b{font-size:12.8px;font-weight:700}
+.comment-head span{font-size:11.5px;color:var(--text-mute);margin-left:auto}
+.comment p{font-size:13.2px;color:var(--text-dim);line-height:1.7}
+.comment p em{font-style:normal;color:var(--accent)}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:15px}
+.news-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.news-thumb{aspect-ratio:3/2;overflow:hidden;background:var(--panel-2)}
+.news-thumb img{width:100%;height:100%;object-fit:cover}
+.news-body{padding:14px 16px 14px 0}
+.news-body h3{font-size:15px;margin-bottom:5px}
+.news-body h3 a:hover{color:var(--brand)}
+.news-meta{font-size:11.8px;color:var(--text-mute);margin-bottom:6px}
+.news-body p{font-size:13px;color:var(--text-dim)}
+
+/* 相关推荐标签索引 */
+.rec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rec-item{
+  display:flex;align-items:center;gap:10px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:11px 14px;font-size:13.5px;transition:.16s;
+}
+.rec-item:hover{border-color:var(--accent);background:var(--panel-2)}
+.rec-item i{
+  font-style:normal;font-size:11.5px;color:var(--accent);flex:0 0 auto;
+  border:1px solid rgba(89,224,192,.3);border-radius:5px;padding:0 6px;
+}
+.rec-item span{color:var(--text-dim);font-size:12px;margin-left:auto;white-space:nowrap}
+
+/* 口碑分层 */
+.tier-list{display:flex;flex-direction:column;gap:11px}
+.tier{
+  display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:center;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 16px;
+}
+.tier-label{font-size:12.5px;font-weight:800;text-align:center;padding:4px 0;border-radius:6px}
+.tier-label.t1{background:rgba(255,90,122,.16);color:var(--brand)}
+.tier-label.t2{background:rgba(255,176,58,.16);color:var(--brand-2)}
+.tier-label.t3{background:rgba(122,162,255,.16);color:var(--accent-2)}
+.tier p{font-size:13.2px;color:var(--text-dim)}
+.tier p b{color:#fff}
+
+/* 页尾 */
+.site-footer{
+  border-top:1px solid var(--line);
+  background:linear-gradient(180deg,transparent,rgba(255,90,122,.05));
+  margin-top:20px;
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:44px 20px 26px}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:34px;margin-bottom:34px}
+.footer-brand .brand{margin-bottom:12px}
+.footer-brand p{font-size:13px;color:var(--text-mute);max-width:300px;line-height:1.8}
+.footer-col h3{font-size:13px;letter-spacing:1.5px;color:var(--text-dim);margin-bottom:12px}
+.footer-col li{margin-bottom:8px}
+.footer-col a{font-size:13px;color:var(--text-mute)}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{
+  border-top:1px solid var(--line);padding-top:18px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-mute);line-height:1.8;
+}
+
+/* ============ 响应式 ============ */
+@media (max-width:1200px){
+  .layout{grid-template-columns:160px minmax(0,1fr) 240px;gap:24px}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 272px;gap:24px}
+  .side-left{
+    position:static;grid-column:1 / -1;order:-1;
+  }
+  .channel-box{padding:12px 14px}
+  .channel-box h2{display:none}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px}
+  .channel-list li a{padding:5px 12px;background:var(--panel-2);font-size:13px}
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:44px 20px 48px}
+  .hero-visual{max-width:420px}
+  .main-nav{display:none}
+  .menu-btn{display:block}
+  .main-nav.open{
+    display:flex;position:absolute;top:var(--header-h);left:0;right:0;
+    flex-direction:column;background:var(--bg-soft);border-bottom:1px solid var(--line);
+    padding:12px 20px 16px;gap:2px;overflow:visible;
+  }
+  .main-nav.open a{padding:9px 12px;border-radius:8px;font-size:14px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .side-right{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+  .side-card{margin-bottom:0}
+  .card-grid{grid-template-columns:1fr}
+  .compare,.comment-grid,.rec-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:110px minmax(0,1fr)}
+}
+@media (max-width:740px){
+  body{font-size:14.5px}
+  .header-inner{gap:12px;padding:0 14px}
+  .brand-name{font-size:16px}
+  .search-box input{width:88px}
+  .notice-inner{padding:0 14px;gap:9px}
+  .notice-more{display:none}
+  .layout{padding:26px 14px 50px}
+  .hero-inner{padding:34px 14px 40px}
+  .hero h1{font-size:31px}
+  .hero-desc{font-size:14.5px}
+  .hero-stats{gap:22px}
+  .hero-stats b{font-size:19px}
+  .section-head{flex-direction:column;align-items:flex-start;gap:4px}
+  .section-head h2{font-size:18px}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .side-right{grid-template-columns:1fr}
+  .overview,.deep{padding:18px 16px 10px}
+  .feed-item{grid-template-columns:66px minmax(0,1fr);gap:10px}
+  .feed-tag{display:none}
+  .news-item{grid-template-columns:96px minmax(0,1fr);gap:12px}
+  .news-body{padding:11px 12px 11px 0}
+  .footer-top{grid-template-columns:1fr;gap:22px}
+  .step{grid-template-columns:32px minmax(0,1fr);padding:13px 14px;gap:11px}
+  .tier{grid-template-columns:74px minmax(0,1fr);gap:11px;padding:11px 13px}
+  .hero-badge{font-size:11.5px;padding:7px 11px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 公告条 -->
+<div class="notice-bar">
+  <div class="notice-inner">
+    <span class="notice-tag">瓜田速报</span>
+    <p class="notice-text">本周新增 <b>27</b> 条爆料档案 · 《夜航团队》第 9 期名场面已上线 · 冬季档 8 档综艺定档日历更新</p>
+    <a class="notice-more" href="#latest">查看更新</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="51 吃瓜网 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5a7a"/>
+            <stop offset="1" stop-color="#ffb03a"/>
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="18" fill="none" stroke="url(#lg1)" stroke-width="2.4"/>
+        <path d="M20 7a13 13 0 0 1 0 26" fill="none" stroke="#59e0c0" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+        <circle cx="20" cy="20" r="6.4" fill="url(#lg1)"/>
+        <circle cx="20" cy="20" r="2.4" fill="#0f1020"/>
+        <circle cx="30.5" cy="11" r="2" fill="#59e0c0"/>
+      </svg>
+      <span class="brand-name">51 吃瓜<span>网</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主题导航">
+      <a href="#overview">瓜田概览</a>
+      <a href="#picks">精选爆料</a>
+      <a href="#latest">最新动态</a>
+      <a href="#category">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">瓜友评论</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜爆料 / 节目名" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+  <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">吃瓜 · 追梗 · 看名场面</span>
+      <h1>51 吃瓜网</h1>
+      <p class="hero-desc">把一天里最值得看的娱乐爆料、综艺名场面和剧集风评集中摊开：谁撕了、哪期炸了、口碑为什么反转，都能在一条时间线里对上。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#picks">看今日精选爆料</a>
+        <a class="btn btn-ghost" href="#latest">最新瓜田动态</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>2,148</b>在架爆料档案</div>
+        <div><b>36</b>档进行中综艺</div>
+        <div><b>12</b>个垂类频道</div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 420 380" role="presentation">
+        <defs>
+          <linearGradient id="hv1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5a7a" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#ffb03a" stop-opacity=".55"/>
+          </linearGradient>
+          <linearGradient id="hv2" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#59e0c0" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#7aa2ff" stop-opacity=".3"/>
+          </linearGradient>
+        </defs>
+        <circle cx="215" cy="185" r="150" fill="url(#hv1)" opacity=".13"/>
+        <circle cx="215" cy="185" r="112" fill="none" stroke="url(#hv2)" stroke-width="1.6" stroke-dasharray="4 8"/>
+        <circle cx="215" cy="185" r="76" fill="none" stroke="#2f3460" stroke-width="1.6"/>
+        <path d="M215 88a97 97 0 0 1 84 48" fill="none" stroke="#ffb03a" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M215 282a97 97 0 0 1-84-48" fill="none" stroke="#59e0c0" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="215" cy="185" r="34" fill="url(#hv1)"/>
+        <path d="M203 185l9 10 18-21" fill="none" stroke="#141222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#22264a" stroke="#2f3460">
+          <rect x="52" y="92" width="66" height="42" rx="8"/>
+          <rect x="308" y="120" width="66" height="42" rx="8"/>
+          <rect x="76" y="248" width="66" height="42" rx="8"/>
+          <rect x="292" y="252" width="66" height="42" rx="8"/>
+        </g>
+        <g fill="#ff5a7a">
+          <circle cx="66" cy="105" r="4"/>
+          <circle cx="322" cy="133" r="4"/>
+        </g>
+        <g fill="#59e0c0">
+          <circle cx="90" cy="261" r="4"/>
+          <circle cx="306" cy="265" r="4"/>
+        </g>
+      </svg>
+      <div class="hero-badge hb1">今日热帖 <b>184</b></div>
+      <div class="hero-badge hb2">名场面 <b>《夜航团队》第 9 期</b></div>
+      <div class="hero-badge hb3">口碑反转 <b>《雾港信号》</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="side-left">
+    <div class="channel-box">
+      <h2>频道索引</h2>
+      <nav aria-label="频道索引">
+        <ul class="channel-list">
+          <li><a href="#overview" class="active">全部瓜田</a></li>
+          <li><a href="#category">综艺名场面</a></li>
+          <li><a href="#category">剧集风评</a></li>
+          <li><a href="#category">选秀投票</a></li>
+          <li><a href="#category">真人秀冲突</a></li>
+          <li><a href="#category">主持人动态</a></li>
+          <li><a href="#category">音乐现场</a></li>
+          <li><a href="#category">短剧速看</a></li>
+          <li><a href="#category">恋情与婚恋</a></li>
+          <li><a href="#category">合约与解约</a></li>
+          <li><a href="#category">票房与收视</a></li>
+          <li><a href="#category">幕后花絮</a></li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main-col">
+
+    <!-- 1 概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <h2>瓜田概览：这一季在追什么</h2>
+        <span class="sub">2026 年 12 月 · 冬季档</span>
+      </div>
+      <div class="overview lead-text">
+        <p><strong>51 吃瓜网</strong>覆盖的内容并不是单一的八卦长文，而是把娱乐生态里几条最容易被搜索的线索并排放在一起：综艺名场面、剧集口碑、选秀赛制、艺人合约变动、票房与收视数据。观众来这里通常带着一个很具体的问题——某期节目为什么被骂、某部剧的评分为什么从 8.2 掉到 6.9、某位嘉宾是真的退赛还是剪辑效果。</p>
+        <p>眼下最热的三个方向是：<strong>《夜航团队》第九期</strong>的分组规则争议、<strong>《雾港信号》</strong>大结局播出后的口碑两极、以及冬季档选秀<strong>《声场 2026》</strong>的初舞台评分标准调整。剧集侧，悬疑短剧《第七封信》靠 12 集体量稳住了讨论度；综艺侧，慢综艺《去山里住三天》以零冲突路线反而积攒了稳定的高分。</p>
+        <p>吃瓜从来不只是看热闹。判断一条爆料值不值得追，通常要看三件事：有没有可核对的原始片段、当事人是否回应、讨论是否集中在作品本身而非人身。下面各个板块按这个逻辑组织，方便先看条目、再看判断依据。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选推荐 -->
+    <section class="section" id="picks">
+      <div class="section-head">
+        <h2>精选爆料与名场面</h2>
+        <span class="sub">6 条今日高热度</span>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/yuhang-team09/400/300" width="400" height="300" loading="lazy" alt="《夜航团队》第九期分组环节现场截图">
+            <span class="card-type">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#latest">《夜航团队》第九期分组规则争议</a></h3>
+            <p class="card-desc">节目把抽签改成队长点名，导致两组实力差距被拉开。争议点在于规则是否临时改动，正片已放出完整会议片段可供核对。</p>
+            <div class="card-tags"><span>分组赛制</span><span>名场面</span><span>剪辑争议</span></div>
+            <div class="card-foot"><span>热度 <b>9,860</b></span><span>更新于 12-03</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/wugang-xinhao/400/300" width="400" height="300" loading="lazy" alt="悬疑剧《雾港信号》大结局剧照">
+            <span class="card-type">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#comments">《雾港信号》大结局口碑两极</a></h3>
+            <p class="card-desc">前 10 集铺垫的港口线在结尾两集被压缩，观众分成“留白高级”和“烂尾”两派。评分从 8.2 回落到 7.4。</p>
+            <div class="card-tags"><span>悬疑剧</span><span>大结局</span><span>评分下滑</span></div>
+            <div class="card-foot"><span>热度 <b>8,420</b></span><span>评分 7.4</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shengchang2026/400/300" width="400" height="300" loading="lazy" alt="选秀节目《声场 2026》初舞台评审席">
+            <span class="card-type">选秀</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#deep">《声场 2026》初舞台评分标准调整</a></h3>
+            <p class="card-desc">今年把“现场票”权重从 40% 降到 25%，新增专业评审团独立打分。第一期就出现现场票第一、总分第五的情况。</p>
+            <div class="card-tags"><span>赛制调整</span><span>初舞台</span><span>投票权重</span></div>
+            <div class="card-foot"><span>热度 <b>7,650</b></span><span>更新于 12-02</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/diqifengxin/400/300" width="400" height="300" loading="lazy" alt="悬疑短剧《第七封信》海报画面">
+            <span class="card-type">短剧</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">《第七封信》12 集体量为何被夸</a></h3>
+            <p class="card-desc">单集 18 分钟、无注水支线，每集结尾留一个可验证的线索。观众普遍认为这种密度比 40 集长剧更适合悬疑题材。</p>
+            <div class="card-tags"><span>悬疑短剧</span><span>节奏</span><span>线索设计</span></div>
+            <div class="card-foot"><span>热度 <b>6,930</b></span><span>评分 8.6</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/qushanli/400/300" width="400" height="300" loading="lazy" alt="慢综艺《去山里住三天》山间木屋场景">
+            <span class="card-type">慢综艺</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">《去山里住三天》零冲突路线</a></h3>
+            <p class="card-desc">没有剧本冲突、没有淘汰，靠做饭和聊天撑起 90 分钟。第三期嘉宾聊职业焦虑的段落成为本季讨论度最高的片段。</p>
+            <div class="card-tags"><span>慢综艺</span><span>治愈向</span><span>真实对话</span></div>
+            <div class="card-foot"><span>热度 <b>6,140</b></span><span>评分 8.9</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/hejie-livehouse/400/300" width="400" height="300" loading="lazy" alt="音乐现场节目《现场不打烊》舞台灯光">
+            <span class="card-type">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">《现场不打烊》直播事故复盘</a></h3>
+            <p class="card-desc">第二期收音中断 47 秒，歌手继续清唱完成段落。节目组事后放出未修音素材，反而带动了一波好评。</p>
+            <div class="card-tags"><span>音乐现场</span><span>直播事故</span><span>未修音</span></div>
+            <div class="card-foot"><span>热度 <b>5,720</b></span><span>更新于 12-01</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="latest">
+      <div class="section-head">
+        <h2>最新瓜田动态</h2>
+        <span class="sub">12 条 · 按时间倒序</span>
+      </div>
+      <ul class="feed-list">
+        <li class="feed-item"><span class="feed-time">12-03 21:40</span><div class="feed-main"><b>《夜航团队》第九期正片上线</b><span>完整分组会议片段放出，时长 11 分 26 秒</span></div><span class="feed-tag">综艺</span></li>
+        <li class="feed-item"><span class="feed-time">12-03 19:15</span><div class="feed-main"><b>《雾港信号》导演发长文回应结局</b><span>解释两集压缩原因，称原计划有 14 集</span></div><span class="feed-tag">剧集</span></li>
+        <li class="feed-item"><span class="feed-time">12-03 16:02</span><div class="feed-main"><b>《声场 2026》第二期票数公开</b><span>专业评审团首次给出满票，现场票出现分票</span></div><span class="feed-tag">选秀</span></li>
+        <li class="feed-item"><span class="feed-time">12-03 12:30</span><div class="feed-main"><b>冬季档 8 档综艺定档日历更新</b><span>包含 3 档新综与 5 档回归节目</span></div><span class="feed-tag">排播</span></li>
+        <li class="feed-item"><span class="feed-time">12-02 22:08</span><div class="feed-main"><b>《第七封信》确认开发第二季</b><span>仍保持 12 集体量，主创团队不变</span></div><span class="feed-tag">短剧</span></li>
+        <li class="feed-item"><span class="feed-time">12-02 18:45</span><div class="feed-main"><b>《去山里住三天》第四期嘉宾公布</b><span>为两位舞台剧演员，无综艺常驻经验</span></div><span class="feed-tag">慢综艺</span></li>
+        <li class="feed-item"><span class="feed-time">12-02 14:20</span><div class="feed-main"><b>某艺人工作室就合约纠纷发布声明</b><span>称已进入协商阶段，未提及具体条款</span></div><span class="feed-tag">合约</span></li>
+        <li class="feed-item"><span class="feed-time">12-01 23:10</span><div class="feed-main"><b>《现场不打烊》放出未修音素材</b><span>共 6 段，含第二期收音中断片段</span></div><span class="feed-tag">音乐</span></li>
+        <li class="feed-item"><span class="feed-time">12-01 17:36</span><div class="feed-main"><b>《雾港信号》评分回落至 7.4</b><span>近 7 日新增评价中三星占比升至 31%</span></div><span class="feed-tag">口碑</span></li>
+        <li class="feed-item"><span class="feed-time">12-01 11:05</span><div class="feed-main"><b>周末票房榜更新</b><span>新片《雪线以南》首周 1.86 亿，排片占比 24%</span></div><span class="feed-tag">票房</span></li>
+        <li class="feed-item"><span class="feed-time">11-30 20:50</span><div class="feed-main"><b>主持人访谈节目改版</b><span>由周播改为双周播，单集时长增加至 70 分钟</span></div><span class="feed-tag">主持</span></li>
+        <li class="feed-item"><span class="feed-time">11-30 15:12</span><div class="feed-main"><b>《声场 2026》退赛名单确认</b><span>两位选手因档期退出，赛制补位规则待公布</span></div><span class="feed-tag">选秀</span></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="category">
+      <div class="section-head">
+        <h2>分类入口</h2>
+        <span class="sub">8 个垂类 · 点击筛选</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="综艺">综艺</button>
+        <button class="filter-btn" data-filter="剧集">剧集</button>
+        <button class="filter-btn" data-filter="选秀">选秀</button>
+        <button class="filter-btn" data-filter="音乐">音乐</button>
+        <button class="filter-btn" data-filter="短剧">短剧</button>
+        <button class="filter-btn" data-filter="票房">票房</button>
+        <button class="filter-btn" data-filter="合约">合约</button>
+      </div>
+      <div class="cat-grid" id="catGrid">
+        <div class="cat-item" data-cat="综艺"><b>综艺名场面</b><span>分组争议、临场救场、剪辑前后对比</span></div>
+        <div class="cat-item" data-cat="剧集"><b>剧集风评</b><span>开分、结局、原著改编差异</span></div>
+        <div class="cat-item" data-cat="选秀"><b>选秀投票</b><span>赛制权重、现场票与专业评审分歧</span></div>
+        <div class="cat-item" data-cat="综艺"><b>真人秀冲突</b><span>规则分歧、合作破裂、事后回应</span></div>
+        <div class="cat-item" data-cat="音乐"><b>音乐现场</b><span>直播事故、未修音素材、现场表现</span></div>
+        <div class="cat-item" data-cat="短剧"><b>短剧速看</b><span>12 集体量、单集时长、节奏密度</span></div>
+        <div class="cat-item" data-cat="票房"><b>票房与收视</b><span>首周成绩、排片占比、收视曲线</span></div>
+        <div class="cat-item" data-cat="合约"><b>合约与解约</b><span>工作室声明、协商进展、条款争议</span></div>
+      </div>
+      <p class="no-result" id="catNoResult">没有匹配该分类的入口，请选择其他分类。</p>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="section-head">
+        <h2>深度解析：三种瓜的成色差别</h2>
+        <span class="sub">约 480 字</span>
+      </div>
+      <div class="deep">
+        <h3>规则类争议：可核对的部分最多</h3>
+        <p>像《夜航团队》第九期这种分组规则改动，属于最容易判断真伪的一类。节目组是否临时改规则，取决于正片里有没有完整的规则宣读环节、有没有时间戳可查的会议画面。这类爆料的价值在于<strong>可核对</strong>：观众可以逐帧比对预告与正片，得出相对确定的结论。反过来，只靠“工作人员爆料”的截图，可信度就低很多。</p>
+        <h3>口碑类争议：分歧本身才是信息</h3>
+        <p>《雾港信号》的结局争议并不存在谁对谁错。前 10 集铺了港口线和时间线两条伏笔，最后两集只收了一条，观众分成两派很正常。判断这类瓜时，重点不是站队，而是看分歧集中在哪：</p>
+        <ul>
+          <li><b>节奏问题</b>——是否在最后两集明显加速，支线被砍。</li>
+          <li><b>逻辑问题</b>——关键线索是否有前置铺垫，还是临时补设定。</li>
+          <li><b>改编差异</b>——原著结局与剧版是否不同，改动是否有说明。</li>
+        </ul>
+        <p>如果分歧集中在节奏和改编，属于创作选择；如果集中在逻辑硬伤，才是真正的问题。这两者在讨论区经常被混为一谈。</p>
+        <h3>赛制类瓜：先看权重，再看结果</h3>
+        <p>《声场 2026》把现场票权重从 40% 降到 25%，直接改变了初舞台的排名结构。第一期出现“现场票第一、总分第五”，不是黑幕，而是权重设计的结果。看这类瓜，先确认三件事：现场票占比、专业评审人数、是否有加权修正项。三项确定后，排名基本可以自己推算出来，不需要依赖“内部消息”。</p>
+        <p>至于合约纠纷，通常信息量最少、周期最长。工作室声明往往只写到“协商阶段”，具体条款不会公开，这类内容适合跟进时间线，不适合下结论。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2>观看指南：从哪条开始追</h2>
+        <span class="sub">4 步判断</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>先按类型定顺序</h3>
+            <p>想快速获得信息量，从规则类争议入手，比如分组赛制、投票权重；想放松，从慢综艺和短剧入手。悬疑剧建议等完结再集中看，避免被周更讨论带偏判断。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>判断一条爆料值不值得投入时间</h3>
+            <p>看三点：有没有原始片段、当事人或节目组是否回应、讨论是否围绕作品。三者缺两项，通常只值得扫一眼标题。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>同类条目怎么比较</h3>
+            <p>综艺比“有效时长”，即去掉重复剪辑后真正推进内容的分钟数；剧集比“信息密度”，即单集抛出并回收的线索数量；短剧比“结尾完成度”，一格没填满就算扣分。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>什么时候该停止跟进</h3>
+            <p>当讨论从作品转向人身、当所有信源都指向同一张无出处截图、当事方已明确回应且无新证据时，这条瓜基本可以收尾了。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 对照面板 -->
+    <section class="section" id="compare">
+      <div class="section-head">
+        <h2>长剧与短剧怎么选</h2>
+        <span class="sub">两种消费路径对照</span>
+      </div>
+      <div class="compare">
+        <div class="compare-panel a">
+          <h3>长剧 <em>40 集以上</em></h3>
+          <dl>
+            <dt>适合场景</dt>
+            <dd>通勤、家务等碎片时间连续追更</dd>
+            <dt>优势</dt>
+            <dd>人物关系铺得开，群像和支线更完整</dd>
+            <dt>风险</dt>
+            <dd>中段注水、结局压缩，像《雾港信号》那样收尾吃力</dd>
+            <dt>判断依据</dt>
+            <dd>看第 12 至 18 集是否掉速，掉速基本难回</dd>
+          </dl>
+        </div>
+        <div class="compare-panel b">
+          <h3>短剧 <em>12 集左右</em></h3>
+          <dl>
+            <dt>适合场景</dt>
+            <dd>周末整块时间一次看完</dd>
+            <dt>优势</dt>
+            <dd>密度高、无支线注水，《第七封信》是典型</dd>
+            <dt>风险</dt>
+            <dd>人物深度有限，世界观展开不足</dd>
+            <dt>判断依据</dt>
+            <dd>看单集是否都有可回收的线索，而不是靠结尾反转硬撑</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 FAQ -->
+    <section class="section faq" id="faq">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <span class="sub">6 个高频问题</span>
+      </div>
+      <details>
+        <summary>综艺一般多久更新一期，名场面什么时候能看？</summary>
+        <div class="faq-body">周播综艺通常固定在工作日晚间上线，正片之后 2 到 6 小时会放出未播花絮。名场面片段一般比正片晚半天到一天，剪辑号会先出短版，想核对完整语境还是得看正片对应时段。</div>
+      </details>
+      <details>
+        <summary>《雾港信号》和《第七封信》都是悬疑，区别在哪？</summary>
+        <div class="faq-body">前者是 24 集长剧，重氛围和群像，靠港口线与时间线双线推进，缺点是收尾吃力；后者是 12 集短剧，单集 18 分钟，每集结尾留一个可验证线索，密度更高但人物层次相对薄。想一次看完选后者，想慢慢沉浸选前者。</div>
+      </details>
+      <details>
+        <summary>第一次接触选秀节目，从哪一期开始看比较好？</summary>
+        <div class="faq-body">建议从初舞台之后的第一次公演开始。初舞台更多是个人展示，公演才看得出分组协作和赛制权重的影响。如果只想了解规则，看第一期开头的规则宣读段落就够了。</div>
+      </details>
+      <details>
+        <summary>现场票和专业评审票，哪个更能代表实力？</summary>
+        <div class="faq-body">两者测的东西不同。现场票反映即时感染力和粉丝动员能力，专业评审票更看技术完成度。权重调整后，像《声场 2026》这种 25% 现场票的设置，会让技术型选手更容易靠前，但也可能低估现场表现力强的选手。</div>
+      </details>
+      <details>
+        <summary>剧集评分从 8 分掉到 7 分，通常是什么原因？</summary>
+        <div class="faq-body">多数情况是结局引发的集中差评，而不是全剧质量下滑。可以看近 7 日新增评价的星级分布，如果三星占比明显上升，通常是“能看但不满”；如果一星突然集中，才更可能是真问题。评分回落本身不等于烂尾。</div>
+      </details>
+      <details>
+        <summary>合约纠纷类的爆料，一般要跟多久才有结果？</summary>
+        <div class="faq-body">从工作室发声明到正式结果，常见周期是几个月到一年，中间往往只有零散进展。这类内容适合按时间线跟进关键节点——声明、协商、是否进入仲裁，而不是每天刷更新。</div>
+      </details>
+    </section>
+
+    <!-- 9 评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <h2>瓜友评论</h2>
+        <span class="sub">16 条 · 精选</span>
+      </div>
+      <div class="comment-grid">
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a7a">柠</span><b>柠檬不加糖</b><span>12-03</span></div><p>《夜航团队》那段会议我反复看了三遍，规则确实是在开会时才定的，不是剪辑锅。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">夜</span><b>夜航老观众</b><span>12-03</span></div><p>第九期分组确实不公平，但节目组敢放完整片段，这点比很多综艺强。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#59e0c0">雾</span><b>雾港追完的人</b><span>12-03</span></div><p>结局我不觉得烂，就是太赶了。要是给到 14 集，港口线能收得更好。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#7aa2ff">第</span><b>第七封信读者</b><span>12-02</span></div><p>12 集真的刚刚好，每集结尾那个线索我都能自己推，很久没这种体验了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff8a4a">声</span><b>声场观察员</b><span>12-02</span></div><p>现场票降到 25% 之后排名变化很明显，技术流终于不吃亏了，但也有点无聊。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c86bff">山</span><b>山里住三天</b><span>12-02</span></div><p>第三期聊职业焦虑那段我看了两遍，比很多冲突向综艺真实多了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#59e0c0">不</span><b>不打烊听众</b><span>12-01</span></div><p>收音断了还在清唱，这个处理我给满分。放出未修音素材也很坦诚。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a7a">雪</span><b>雪线以南</b><span>12-01</span></div><p>首周 1.86 亿不算爆，但排片只有 24%，后劲应该还有。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#7aa2ff">合</span><b>合约围观者</b><span>12-01</span></div><p>工作室声明写得挺含糊的，只说到协商阶段，还是等后续吧。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">剪</span><b>剪辑显微镜</b><span>11-30</span></div><p>对比了预告和正片，分组那段确实有删减，但不是关键部分。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c86bff">慢</span><b>慢综爱好者</b><span>11-30</span></div><p>零冲突路线能撑住 90 分钟不容易，主要是嘉宾选得好，不硬凹人设。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#59e0c0">评</span><b>评分看板</b><span>11-30</span></div><p>7.4 其实还算合理，前 10 集值 8.5，最后两集拉低了整体。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff8a4a">退</span><b>退赛名单关注</b><span>11-29</span></div><p>两位选手退出之后补位规则还没说清楚，这块希望能早点公布。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#7aa2ff">主</span><b>主持线观察</b><span>11-29</span></div><p>改成双周播有点可惜，访谈类节目还是周播更有连续性。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a7a">短</span><b>短剧速食党</b><span>11-29</span></div><p>现在短剧太多了，能像《第七封信》这样不靠结尾反转硬撑的真不多。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">路</span><b>路人甲看瓜</b><span>11-28</span></div><p>说实话有些爆料就是截图配文字，连原始片段都没有，看多了会麻木。</p></div>
+      </div>
+    </section>
+
+    <!-- 10 资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2>相关资讯</h2>
+        <span class="sub">6 条 · 近期</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/dongji-dingdang/600/400" width="600" height="400" loading="lazy" alt="冬季档综艺定档日历排播表"></div>
+          <div class="news-body">
+            <h3><a href="#latest">冬季档 8 档综艺定档，慢综艺占三席</a></h3>
+            <p class="news-meta">2026-12-03 · 排播</p>
+            <p>包含 3 档新综与 5 档回归节目，《去山里住三天》第二季确认接档。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/wugang-daoyan/600/400" width="600" height="400" loading="lazy" alt="《雾港信号》导演回应结局的长文截图"></div>
+          <div class="news-body">
+            <h3><a href="#comments">《雾港信号》导演回应结局压缩原因</a></h3>
+            <p class="news-meta">2026-12-03 · 剧集</p>
+            <p>称原计划 14 集，后两集合并导致港口线收束过快，未提是否会补拍。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/shengchang-piaoshu/600/400" width="600" height="400" loading="lazy" alt="《声场 2026》评审席投票数据面板"></div>
+          <div class="news-body">
+            <h3><a href="#deep">《声场 2026》第二期票数结构公开</a></h3>
+            <p class="news-meta">2026-12-03 · 选秀</p>
+            <p>专业评审团首次给出满票，现场票出现明显分票，排名结构变化引发讨论。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/diqifengxin-s2/600/400" width="600" height="400" loading="lazy" alt="《第七封信》第二季开发确认画面"></div>
+          <div class="news-body">
+            <h3><a href="#picks">《第七封信》确认开发第二季</a></h3>
+            <p class="news-meta">2026-12-02 · 短剧</p>
+            <p>仍保持 12 集体量，主创团队不变，新案件线索将在结尾彩蛋中预告。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/xueline-yinan/600/400" width="600" height="400" loading="lazy" alt="电影《雪线以南》首周票房数据图"></div>
+          <div class="news-body">
+            <h3><a href="#category">《雪线以南》首周 1.86 亿，排片占比 24%</a></h3>
+            <p class="news-meta">2026-12-01 · 票房</p>
+            <p>口碑稳定在 7.9，次周排片预计上调，成为冬季档首部破亿新片。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/weixiuyin-sucai/600/400" width="600" height="400" loading="lazy" alt="《现场不打烊》未修音素材发布界面"></div>
+          <div class="news-body">
+            <h3><a href="#latest">《现场不打烊》放出 6 段未修音素材</a></h3>
+            <p class="news-meta">2026-12-01 · 音乐</p>
+            <p>含第二期收音中断片段，节目组称后续直播将增加备份音轨。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 11 相关推荐 -->
+    <section class="section" id="related">
+      <div class="section-head">
+        <h2>相关推荐</h2>
+        <span class="sub">延伸方向</span>
+      </div>
+      <div class="rec-grid">
+        <a class="rec-item" href="#deep"><i>赛制</i>分组赛制设计对比<span>3 篇</span></a>
+        <a class="rec-item" href="#compare"><i>体量</i>长剧与短剧收尾差异<span>2 篇</span></a>
+        <a class="rec-item" href="#faq"><i>评分</i>开分到回落的观察方法<span>4 篇</span></a>
+        <a class="rec-item" href="#news"><i>排播</i>冬季档定档日历解读<span>1 篇</span></a>
+        <a class="rec-item" href="#guide"><i>路径</i>悬疑剧集中观看顺序<span>2 篇</span></a>
+        <a class="rec-item" href="#comments"><i>讨论</i>口碑两极的评价分布<span>5 篇</span></a>
+        <a class="rec-item" href="#latest"><i>合约</i>工作室声明时间线梳理<span>1 篇</span></a>
+        <a class="rec-item" href="#picks"><i>现场</i>直播事故的复盘角度<span>2 篇</span></a>
+      </div>
+    </section>
+
+    <!-- 12 口碑分层 -->
+    <section class="section" id="tiers">
+      <div class="section-head">
+        <h2>本周口碑分层</h2>
+        <span class="sub">按讨论质量分层</span>
+      </div>
+      <div class="tier-list">
+        <div class="tier">
+          <span class="tier-label t1">可核对</span>
+          <p><b>《夜航团队》分组规则</b>、<b>《声场 2026》票数结构</b>——有完整片段或公开数据，结论相对确定。</p>
+        </div>
+        <div class="tier">
+          <span class="tier-label t2">有分歧</span>
+          <p><b>《雾港信号》结局</b>、<b>《去山里住三天》节奏</b>——属于创作选择，分歧集中在节奏与改编，不宜简单定性。</p>
+        </div>
+        <div class="tier">
+          <span class="tier-label t3">待观察</span>
+          <p><b>某艺人合约纠纷</b>、<b>《声场 2026》补位规则</b>——目前仅有单方声明，需等待后续进展。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="side-right">
+    <div class="side-card">
+      <h2>今日热榜</h2>
+      <ol class="hot-list">
+        <li><span class="hot-num">1</span><div><a href="#picks">《夜航团队》第九期分组争议</a><div class="hot-meta">热度 9,860</div></div></li>
+        <li><span class="hot-num">2</span><div><a href="#comments">《雾港信号》大结局评价</a><div class="hot-meta">热度 8,420</div></div></li>
+        <li><span class="hot-num">3</span><div><a href="#deep">《声场 2026》评分权重调整</a><div class="hot-meta">热度 7,650</div></div></li>
+        <li><span class="hot-num">4</span><div><a href="#news">《第七封信》确认第二季</a><div class="hot-meta">热度 6,930</div></div></li>
+        <li><span class="hot-num">5</span><div><a href="#guide">《去山里住三天》第三期</a><div class="hot-meta">热度 6,140</div></div></li>
+        <li><span class="hot-num">6</span><div><a href="#latest">《现场不打烊》未修音素材</a><div class="hot-meta">热度 5,720</div></div></li>
+      </ol>
+    </div>
+
+    <div class="side-card">
+      <h2>更新流</h2>
+      <ul class="update-stream">
+        <li><b>12-03 21:40 第九期正片</b><span>《夜航团队》分组会议完整版</span></li>
+        <li><b>12-03 19:15 导演回应</b><span>《雾港信号》结局压缩说明</span></li>
+        <li><b>12-03 16:02 票数公开</b><span>《声场 2026》第二期结构</span></li>
+        <li><b>12-02 22:08 第二季确认</b><span>《第七封信》维持 12 集</span></li>
+        <li><b>12-01 23:10 未修音上线</b><span>《现场不打烊》6 段素材</span></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h2>热搜标签</h2>
+      <div class="tag-cloud">
+        <a href="#picks">分组赛制</a>
+        <a href="#comments">大结局</a>
+        <a href="#deep">投票权重</a>
+        <a href="#news">短剧体量</a>
+        <a href="#guide">慢综艺</a>
+        <a href="#latest">未修音</a>
+        <a href="#category">票房首周</a>
+        <a href="#faq">评分回落</a>
+        <a href="#latest">合约声明</a>
+        <a href="#compare">信息密度</a>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="#ff5a7a" stroke-width="2.4"/>
+            <circle cx="20" cy="20" r="6.4" fill="#ffb03a"/>
+            <circle cx="20" cy="20" r="2.4" fill="#0f1020"/>
+          </svg>
+          <span class="brand-name">51 吃瓜<span>网</span></span>
+        </a>
+        <p>把娱乐爆料、综艺名场面与剧集风评摊在同一条时间线上，先看条目，再判断成色。</p>
+      </div>
+      <div class="footer-col">
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#category">综艺名场面</a></li>
+          <li><a href="#category">剧集风评</a></li>
+          <li><a href="#category">选秀投票</a></li>
+          <li><a href="#category">音乐现场</a></li>
+          <li><a href="#category">短剧速看</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>阅读入口</h3>
+        <ul>
+          <li><a href="#picks">精选爆料</a></li>
+          <li><a href="#latest">最新动态</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>社区</h3>
+        <ul>
+          <li><a href="#comments">瓜友评论</a></li>
+          <li><a href="#tiers">口碑分层</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">相关推荐</a></li>
+          <li><a href="#overview">瓜田概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>页面所载条目、热度、评分与评论为内容示例，用于呈现垂类信息组织方式，不构成事实认定或商业承诺。</p>
+      <p>© 2026 51 吃瓜网 · 内容整理与社区讨论</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 分类筛选 */
+  var buttons = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('#catGrid .cat-item');
+  var noResult = document.getElementById('catNoResult');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      buttons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      items.forEach(function(item){
+        var match = (f === 'all' || item.getAttribute('data-cat') === f);
+        item.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.classList.toggle('on', shown === 0);
+    });
+  });
+
+  /* 站内搜索：在本页可见条目中查找 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var feedback = document.getElementById('searchFeedback');
+  function clearMarks(){
+    document.querySelectorAll('mark[data-search]').forEach(function(m){
+      var parent = m.parentNode;
+      parent.replaceChild(document.createTextNode(m.textContent), m);
+      parent.normalize();
+    });
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    clearMarks();
+    var q = input.value.trim();
+    if(!q){
+      feedback.classList.remove('on');
+      feedback.textContent = '';
+      return;
+    }
+    var roots = document.querySelectorAll('.main-col h3, .main-col .feed-main b, .main-col .cat-item b, .main-col .news-body h3');
+    var hit = 0;
+    roots.forEach(function(el){
+      var text = el.textContent;
+      if(text.indexOf(q) === -1) return;
+      hit++;
+      var idx = text.indexOf(q);
+      var before = document.createTextNode(text.slice(0, idx));
+      var mark = document.createElement('mark');
+      mark.setAttribute('data-search','1');
+      mark.style.background = 'rgba(255,176,58,.35)';
+      mark.style.color = '#fff';
+      mark.style.borderRadius = '3px';
+      mark.textContent = q;
+      var after = document.createTextNode(text.slice(idx + q.length));
+      el.textContent = '';
+      el.appendChild(before);
+      el.appendChild(mark);
+      el.appendChild(after);
+      if(hit === 1){
+        el.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+    });
+    feedback.classList.add('on');
+    feedback.textContent = hit > 0
+      ? '在本页找到 ' + hit + ' 处与「' + q + '」相关的内容，已定位到第一处。'
+      : '本页暂无与「' + q + '」相关的内容，可试试节目名或类型词。';
+  });
+})();
+</script>
+</body>
+  </html>
